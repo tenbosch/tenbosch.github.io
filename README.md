@@ -2,17 +2,18 @@
 
 Personal landing page for **Jeff ten Bosch** — Sr. Solutions Architect at Databricks.
 
-Published via GitHub Pages at **https://tenbosch.github.io**.
+Live at **https://tenbosch.github.io**.
 
-## Stack
+## About the page
 
-Plain HTML + CSS, no build step or dependencies.
+A single-page bio introducing my work in Field Engineering at Databricks, where I
+partner with enterprise customers to design, migrate, and scale their data and AI
+platforms on the Lakehouse. The page covers:
 
-- `index.html` — the single-page site
-- `style.css` — dark theme styles
+- **About** — my role in Field Engineering and focus in Healthcare & Life Sciences
+- **What I Do** — platform migrations, Unity Catalog governance, AI/BI & Genie,
+  GenAI & agentic workloads, Delta Lake performance, and solution architecture
+- **Skills & Tech** — the platforms, languages, and tools I work with
+- **Contact** — email, LinkedIn, GitHub, and company links
 
-## Editing
-
-Edit `index.html` / `style.css` directly and push to `main`. GitHub Pages redeploys
-automatically within about a minute. To preview locally, just open `index.html` in a
-browser.
+Built with plain HTML and CSS.
